@@ -18,7 +18,7 @@
 
 ## 🧭 What HiringNow does
 
-**[HiringNow](https://hiringnow.ai/?utm_source=github&utm_medium=referral&utm_campaign=github-profile&utm_content=what)** reads new jobs straight from employers' careers sites and hiring systems (Greenhouse, Lever, Ashby, Workday and many more) through the day. Over the last 30 days that came to 136,732 new jobs.
+**[HiringNow](https://hiringnow.ai/?utm_source=github&utm_medium=referral&utm_campaign=github-profile&utm_content=what)** reads new jobs straight from employers' careers sites and hiring systems (Greenhouse, Lever, Ashby, Workday and many more) through the day. Over the last 30 days that came to 136,711 new jobs.
 
 It matches those jobs to you, tailors your resume for each one, and fills in the employer's application. It asks you when it needs something it doesn't know, and nothing gets submitted without your approval.
 
@@ -62,14 +62,14 @@ The 2,364 jobs in these lists today were read from these hiring systems, not cop
 
 | Hiring system | Jobs | Share |
 |---|---|---|
-| Ashby | 416 | 18% |
-| Greenhouse | 411 | 17% |
-| SAP SuccessFactors | 379 | 16% |
-| Workday | 125 | 5% |
-| Phenom | 105 | 4% |
-| Lever | 88 | 4% |
-| Oracle | 75 | 3% |
-| SmartRecruiters | 66 | 3% |
+| Greenhouse | 481 | 20% |
+| Ashby | 470 | 20% |
+| SAP SuccessFactors | 436 | 18% |
+| Workday | 138 | 6% |
+| Phenom | 120 | 5% |
+| Lever | 105 | 4% |
+| Oracle | 87 | 4% |
+| SmartRecruiters | 73 | 3% |
 
 ---
 
